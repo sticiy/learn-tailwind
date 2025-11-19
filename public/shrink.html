@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex shrink</title>
+    <style>
+        #container {
+            display: flex;
+            flex-direction: row;
+            width: 300px;
+            /* background: blue; */
+            border: 1px solid black;
+            gap: 12px;
+        }
+
+        #container div {
+            background: violet;
+            width: 200px;
+            border: 1px solid #dedede;
+            flex-grow: 1;
+            flex-basis: 110px;
+        }
+
+        #container div.shrink {
+            flex-shrink: 10;
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div>a</div>
+        <div class="shrink">b</div>
+        <div>c</div>
+    </div>
+</body>
+</html>

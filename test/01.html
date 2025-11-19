@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="../src/output.css" />
+        
+    </head>
+    <body>
+        <p
+            class="text-sm md:text-base lg:text-xl hover:text-red-500 text-blue-700"
+        >
+            Ini teks responsive.
+        </p>
+
+        <div class="flex flex-col md:flex-row">
+            <div class="w-full md:w-1/3 bg-blue-100">A</div>
+            <div class="w-full md:w-2/3 bg-amber-300">B</div>
+        </div>
+
+        <div class="p-2 sm:p-4 md:p-6 lg:p-10">Box responsive</div>
+
+        <div class="hidden md:block">Menu desktop</div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4">
+            <div class="p-4 bg-white rounded shadow">Card 1</div>
+            <div class="p-4 bg-white rounded shadow">Card 2</div>
+            <div class="p-4 bg-white rounded shadow">Card 3</div>
+        </div>
+
+        <!-- Example: Responsive Tailwind Card -->
+        <div class="max-w-4xl mx-auto p-6 bg-blue-200">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden md:flex md:items-center">
+                <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?q=80&w=640&auto=format&fit=crop&s=placeholder" alt="Product" class="w-full h-48 object-cover md:w-48 md:h-48">
+                <div class="p-6 flex-1">
+                    <h3 class="text-xl font-semibold text-gray-900">Elegant Product Card</h3>
+                    <p class="mt-2 text-sm text-gray-600">A short description that highlights the main features of the product. Concise, useful, and attention-grabbing.</p>
+
+                    <div class="mt-4 flex items-center flex-wrap gap-2">
+                        <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded">New</span>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Eco</span>
+                        <span class="inline-block bg-gray-100 text-gray-800 text-xs px-2 py-1 rounded">1-year warranty</span>
+                    </div>
+
+                    <div class="mt-6 flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-gray-900">$129</span>
+                            <span class="text-sm text-gray-500 ml-2">/ unit</span>
+                        </div>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="size-8 bg-green-500 rounded-xl">+</button>
+
+        <div class="flex flex-col justify-center items-center h-64">
+            <div class="bg-yellow-400 size-12 text-center">Box 1</div>
+            <div class="bg-amber-800 size-12">Box 2</div>
+        </div>
+    </body>
+</html>
