@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>columns Tailwind</title>
+    <link rel="stylesheet" href="../../src/output.css">
+</head>
+<body>
+    <h1>Columns Set with Number</h1>
+    <div class="columns-3 gap-4">
+        <div class="bg-red-300 aspect-3/2">1</div>
+        <div class="bg-yellow-200 aspect-square">2</div>
+        <div class="bg-blue-600 aspect-4/2">3</div>
+        <div class="bg-green-100 aspect-square">4</div>
+        <div class="bg-gray-400 aspect-video">5</div>
+        <div class="bg-orange-600 aspect-3/2">6</div>
+    </div>
+
+    <br>
+    <h1>Columns set by width</h1>
+    <div class="columns-3xl gap-4 max-w-sm h-48">
+        <div class="bg-red-300 aspect-square">1</div>
+        <div class="bg-yellow-200 aspect-3/2">2</div>
+        <div class="bg-blue-600 aspect-square">3</div>
+        <!-- <div class="bg-green-100 aspect-3/2">4</div>
+        <div class="bg-gray-400 aspect-square">5</div>
+        <div class="bg-orange-600 aspect-3/2">6</div> -->
+
+    </div>
+
+    <br>
+    <h1>Columns costum value</h1>
+    <div class="columns-[30vw]">
+        <div class="bg-red-300 aspect-square">1</div>
+        <div class="bg-yellow-200 aspect-3/2">2</div>
+        <div class="bg-blue-600 aspect-square">3</div>
+        <div class="bg-green-100 aspect-3/2">4</div>
+        <div class="bg-gray-400 aspect-square">5</div>
+        <div class="bg-orange-600 aspect-3/2">6</div>
+    </div>
+
+    <br>
+    <h1>Responsive Design</h1>
+    <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+        <div class="bg-red-300 aspect-3/2">1</div>
+        <div class="bg-yellow-200 aspect-square">2</div>
+        <div class="bg-blue-600 aspect-4/2">3</div>
+        <div class="bg-green-100 aspect-square">4</div>
+        <div class="bg-gray-400 aspect-video">5</div>
+        <div class="bg-orange-600 aspect-3/2">6</div>
+    </div>
+</body>
+</html>
